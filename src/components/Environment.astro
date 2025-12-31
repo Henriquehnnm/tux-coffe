@@ -1,0 +1,64 @@
+---
+const Images = [
+    {
+        url: "https://images.unsplash.com/photo-1521017432531-fbd92d768814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBzaG9wJTIwaW50ZXJpb3J8ZW58MXx8fHwxNzY2MTE5ODA5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        title: "Ambiente Acolhedor",
+    },
+    {
+        url: "https://images.unsplash.com/photo-1627741162666-c588fc1689da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBzaG9wJTIwYWVzdGhldGljfGVufDF8fHx8MTc2NjEwOTg2M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        title: "Design Minimalista",
+    },
+    {
+        url: "https://images.unsplash.com/photo-1569096651661-820d0de8b4ab?q=80&w=663&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        title: "Conforto simples",
+    },
+    {
+        url: "https://images.unsplash.com/photo-1621865200837-f1e4fd444ec8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsYXR0ZSUyMGFydCUyMGJhcmlzdGF8ZW58MXx8fHwxNzY2MDY0MjEzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        title: "Arte do Café",
+    },
+    {
+        url: "https://images.unsplash.com/photo-1743389412243-7dbfdf6c48dd?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        title: "Trabalhe ou relaxe",
+    },
+    {
+        url: "https://images.unsplash.com/photo-1692846818610-dac18eb97a6b?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        title: "Lugar tranquilo",
+    },
+];
+---
+
+<section>
+    <div class="text-center flex flex-col gap-1">
+        <span class="text-copper">Ambiente</span>
+        <h3 class="text-6xl font-accent">
+            Nosso <strong
+                class="bg-linear-to-r from-gold-matte to-copper bg-clip-text text-transparent font-semibold"
+            >
+                Espaço
+            </strong>
+        </h3>
+        <p class="text-milk pb-15">
+            Um refúgio urbano onde cada detalhe foi pensado para sua experiência
+        </p>
+    </div>
+    <div
+        class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[280px] pb-15"
+    >
+        {
+            Images.map((image) => (
+                <div
+                    class:list={[
+                        "group relative overflow-hidden rounded-2xl",
+                        image.span,
+                    ]}
+                >
+                    <img
+                        src={image.url}
+                        alt={image.title}
+                        class="w-full h-full object-cover transition-transform group-hover:scale-110 brightness-70"
+                    />
+                </div>
+            ))
+        }
+    </div>
+</section>

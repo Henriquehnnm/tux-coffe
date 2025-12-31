@@ -1,0 +1,63 @@
+---
+const cards = [
+    {
+        image: "https://images.unsplash.com/photo-1672570050756-4f1953bde478?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBiZWFucyUyMHJvYXN0ZWR8ZW58MXx8fHwxNzY2MTY0MDYyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        title: "Grãos Premium",
+        tag: "Origem Única",
+        description: "Selecionados das melhores fazendas de altitude",
+    },
+    {
+        image: "https://images.unsplash.com/photo-1716623816154-82045bc02706?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlc3ByZXNzbyUyMG1hY2hpbmUlMjBwcm9mZXNzaW9uYWx8ZW58MXx8fHwxNzY2MTY3NDcyfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        title: "Equipamentos",
+        tag: "Tecnologia de Ponta",
+        description: "Máquinas profissionais para extração perfeita",
+    },
+    {
+        image: "https://images.unsplash.com/photo-1621865200837-f1e4fd444ec8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsYXR0ZSUyMGFydCUyMGJhcmlzdGF8ZW58MXx8fHwxNzY2MDY0MjEzfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral",
+        title: "Latte Art",
+        tag: "Arte na Xícara",
+        description: "Baristas especializados em criar experiências visuais",
+    },
+];
+---
+
+<section>
+    <div class="text-center flex flex-col gap-1">
+        <span class="text-copper">Destaques</span>
+        <h3 class="text-6xl font-accent pb-15">
+            Nossos <strong
+                class="bg-linear-to-r from-gold-matte to-copper bg-clip-text text-transparent font-semibold"
+                >Diferenciais</strong
+            >
+        </h3>
+    </div>
+    <div class="flex justify-center items-center">
+        <div
+            class="max-w-7xl grid grid-cols-1 lg:grid-cols-3 p-10 gap-5 drop-shadow-[0_0_120px_rgba(202,172,107,0.4)] pb-15"
+        >
+            {
+                cards.map((card) => (
+                    <div class="bg-warm-brown/20 backdrop-blur-2xl border border-copper/40 p-5 rounded-xl flex flex-col gap-2 xl:hover:scale-105 transition-all">
+                        <img
+                            src={card.image}
+                            alt={card.title}
+                            width="400"
+                            height="400"
+                            class="rounded-xl brightness-50"
+                        />
+                        <div class="flex flex-col gap-3">
+                            <div class="flex justify-between items-center">
+                                <span class="h-[0.5px] rounded-xl w-[30%] block bg-linear-to-r from-copper to-warm-brown/40 invisible lg:visible" />
+                                <span class="text-copper invisible lg:visible">
+                                    {card.tag}
+                                </span>
+                            </div>
+                            <h4 class="text-2xl">{card.title}</h4>
+                            <p class="text-milk">{card.description}</p>
+                        </div>
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>

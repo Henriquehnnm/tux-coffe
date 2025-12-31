@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+@theme {
+  --default-font-family: "IBM Plex Sans", sans-serif;
+  --font-accent: "IBM Plex Serif", Serif;
+
+  --color-espresso: oklch(6.4% 0.01 297);
+  --color-dark-brown: oklch(11.6% 0.016 45);
+  --color-warm-brown: oklch(24.1% 0.04 55);
+  --color-caramel: oklch(51.5% 0.063 80);
+  --color-soft-beige: oklch(78.6% 0.044 90);
+  --color-milk: oklch(69.21% 0.012 85.05);
+  --color-copper: oklch(56.1% 0.098 60);
+  --color-gold-matte: oklch(75.6% 0.091 85);
+}

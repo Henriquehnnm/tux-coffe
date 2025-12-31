@@ -1,0 +1,82 @@
+[
+  {
+    "category": "Espressos",
+    "items": [
+      {
+        "name": "Espresso Clássico",
+        "description": "Blend exclusivo da casa, notas de caramelo",
+        "price": "R$ 8,00"
+      },
+      {
+        "name": "Espresso Duplo",
+        "description": "Dose dupla de intensidade e sabor",
+        "price": "R$ 12,00"
+      },
+      {
+        "name": "Macchiato",
+        "description": "Espresso com toque de espuma de leite",
+        "price": "R$ 10,00"
+      }
+    ]
+  },
+  {
+    "category": "Cafés Especiais",
+    "items": [
+      {
+        "name": "Flat White",
+        "description": "Microespuma aveludada sobre espresso",
+        "price": "R$ 16,00"
+      },
+      {
+        "name": "Cappuccino Artesanal",
+        "description": "Equilíbrio entre café, leite e espuma",
+        "price": "R$ 14,00"
+      },
+      {
+        "name": "Latte Premium",
+        "description": "Café suave com arte em latte inclusa",
+        "price": "R$ 15,00"
+      }
+    ]
+  },
+  {
+    "category": "Métodos Alternativos",
+    "items": [
+      {
+        "name": "V60 Pour Over",
+        "description": "Café filtrado com precisão, notas cítricas",
+        "price": "R$ 18,00"
+      },
+      {
+        "name": "Aeropress",
+        "description": "Método de imersão, corpo médio e doçura",
+        "price": "R$ 17,00"
+      },
+      {
+        "name": "Chemex",
+        "description": "Filtração lenta, café limpo e aromático",
+        "price": "R$ 20,00"
+      }
+    ]
+  },
+  {
+    "category": "Cold Brew",
+    "items": [
+      {
+        "name": "Cold Brew Clássico",
+        "description": "Extração a frio por 16h, naturalmente doce",
+        "price": "R$ 14,00"
+      },
+      {
+        "name": "Nitro Cold Brew",
+        "description": "Infusionado com nitrogênio, cremoso",
+        "price": "R$ 18,00"
+      },
+      {
+        "name": "Tonic Coffee",
+        "description": "Espresso, água tônica e gelo, refrescante",
+        "price": "R$ 16,00"
+      }
+    ]
+  }
+]
